@@ -1,1 +1,2 @@
-console.log("IRIE Shop cargado correctamente.");
+</> JavaScript 
+console.log ("Irie shop cargando correctamente.");
